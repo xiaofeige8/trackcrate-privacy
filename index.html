@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Suno Downloader - TrackCrate 隐私政策 / Privacy Policy</title>
+<meta name="description" content="Privacy policy for the Suno Downloader - TrackCrate Chrome extension. No accounts, no server, no data selling.">
+<style>
+  :root { color-scheme: light dark; }
+  body { margin:0; background:#0f1115; color:#e8eaf0; font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",Arial,sans-serif; }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 56px 22px 96px; }
+  h1 { font-size: 28px; line-height:1.35; margin: 0 0 10px; }
+  h2 { font-size: 21px; margin: 44px 0 12px; padding-top: 18px; border-top: 1px solid #262a33; }
+  h3 { font-size: 17px; margin: 26px 0 8px; color:#cfd4e0; }
+  p, li { color:#c8cdd8; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  .meta { color:#8b93a4; font-size: 14px; margin: 2px 0; }
+  code { background:#1b1f27; padding:1px 6px; border-radius:4px; font-size: 14px; }
+  a { color:#7aa2ff; }
+  hr { border:0; border-top:1px solid #262a33; margin: 40px 0; }
+  .contact { background:#161a21; border:1px solid #262a33; border-radius:10px; padding:16px 18px; }
+  footer { color:#6f7686; font-size:13px; margin-top:48px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Suno Downloader - TrackCrate 隐私政策 / Privacy Policy</h1>
+  <p class="meta">生效日期 / Effective date：2026年12月18日 / December 18, 2026</p>
+  <p class="meta">适用产品 / Product：Suno Downloader - TrackCrate（Chrome 扩展程序 / Chrome extension，Chrome Web Store ID：ieadgkimpoakjepofepjhfoodoemeboo）</p>
+  <p class="meta">联系方式 / Contact：361053120@163.com</p>
+
+  <hr>
+
+  <h2>中文（简体）</h2>
+
+  <h3>1. 一句话说明</h3>
+  <p>本扩展是一个本地运行的导出工具：它只把你自己在 Suno 页面上选中、且你的账号本来就能访问的歌曲，导出为音频、歌词和元数据文件，保存到你指定的文件夹。它不建立账号体系，不搭建服务器，不上传、不出售、不共享你的任何数据。</p>
+
+  <h3>2. 我们处理哪些数据，为什么</h3>
+  <ul>
+    <li>页面内容（suno.com）：读取你当前页面上的歌曲列表、选中的歌曲信息（标题、时长、封面地址、歌词），用于生成导出文件和文件命名。这些内容只在你本机的内存中处理，处理完即丢弃。</li>
+    <li>会话凭证（authorization 头）：为了向 Suno 请求你已经有权访问的音频，本扩展会读取你自己登录 Suno 时浏览器本来就在发送的 authorization 请求头，并在本次会话的内存中临时使用。该凭证不会被写入存储、不会写日志、不会发送到除 Suno 官方接口以外的任何地址。</li>
+    <li>扩展设置：导出格式、是否包含歌词与元数据、上次使用的保存文件夹句柄，保存在浏览器本地的 <code>chrome.storage</code> 中，用于下次打开面板时恢复你的选择。你可以随时在浏览器中卸载扩展来删除这些数据。</li>
+  </ul>
+
+  <h3>3. 我们不做什么</h3>
+  <ul>
+    <li>不收集个人身份信息、健康信息、财务与付款信息、身份验证信息、个人通讯、位置、网络记录、用户活动。</li>
+    <li>不含任何统计、埋点、广告或第三方 SDK，不向任何第三方出售或传输用户数据。</li>
+    <li>不设立后台服务器，不上传音频、歌词或你的使用记录。扩展运行的唯一外部请求指向 Suno 官方域名及其 CDN、S3 存储域名。</li>
+    <li>不将数据用于与单一用途（把你在 Suno 上可访问的歌曲导出为本地文件）无关的任何目的；不用于判定信用度或贷款用途。</li>
+  </ul>
+
+  <h3>4. 数据存储与保留</h3>
+  <p>所有设置数据保存在你的浏览器本地。导出文件保存在你自行选择的文件夹中，完全由你掌控。本扩展没有云端副本，因此不存在服务器端的保留期限。</p>
+
+  <h3>5. 权限用途</h3>
+  <ul>
+    <li><code>storage</code>：保存上述导出设置与文件夹授权。</li>
+    <li><code>downloads</code>：把生成的音频、歌词、元数据交给浏览器下载管理器写入你选择的文件夹。</li>
+    <li><code>webRequest</code>：只读观察 Suno 页面自身已发出的请求，取得同一次会话的 authorization 头，用于请求你可访问的音频。</li>
+    <li><code>scripting</code>：在你打开 suno.com 时注入下载面板，并在点击扩展图标时唤起面板。</li>
+    <li>主机权限（suno.com、Suno API 与 CDN、S3 存储域名）：读取歌曲信息、请求 Suno 官方下载地址、下载音频、封面与歌词。</li>
+  </ul>
+
+  <h3>6. 儿童</h3>
+  <p>本扩展不面向 13 岁以下儿童，也不会有意处理儿童的个人数据。</p>
+
+  <h3>7. 与 Suno 的关系</h3>
+  <p>本扩展是独立开发的第三方工具，与 Suno 官方无隶属、无授权、无赞助关系。Suno 的名称与商标归其权利人所有。</p>
+
+  <h3>8. 政策变更</h3>
+  <p>如处理方式发生变化，我们会在本页面更新内容并修改生效日期。继续使用扩展即表示你接受更新后的政策。</p>
+
+  <h3>9. 联系我们</h3>
+  <p>对本政策有任何疑问，或想升级到更高权限、购买其它产品与服务，都欢迎直接联系我们：</p>
+  <div class="contact">
+    <ul>
+      <li>邮箱：361053120@163.com</li>
+      <li>微信：oko123888</li>
+      <li>电话：0633-8153366，手机：15206339995</li>
+      <li>扩展面板内的「联系我们」按钮也会指向同一入口</li>
+    </ul>
+  </div>
+  <p>我们会尽快回复。</p>
+
+  <hr>
+
+  <h2>English</h2>
+
+  <h3>1. Summary</h3>
+  <p>This extension is a local export tool. It saves the songs you select on Suno, and that your own account can already access, as audio, lyric and metadata files in a folder you choose. It has no accounts, no backend server, and it does not upload, sell or share your data.</p>
+
+  <h3>2. What the extension processes, and why</h3>
+  <ul>
+    <li>Page content (suno.com): the song list on the page you are viewing and the details of the tracks you select (title, duration, cover URL, lyrics), used to build and name your export files. This is processed in memory on your device and discarded afterwards.</li>
+    <li>Session credential (authorization header): to request audio your account may access, the extension reads the authorization header that your own browser session already sends to Suno and uses it in memory for that session only. It is never written to storage, never logged, and never sent anywhere except Suno official endpoints.</li>
+    <li>Extension settings: export format, whether lyrics and metadata are included, and the handle of the last folder you picked, stored locally in <code>chrome.storage</code> so the panel reopens with your choices. Uninstalling the extension removes them.</li>
+  </ul>
+
+  <h3>3. What the extension does not do</h3>
+  <ul>
+    <li>It does not collect personally identifiable information, health information, financial and payment information, authentication information, personal communications, location, web history, or user activity.</li>
+    <li>It contains no analytics, tracking, advertising or third-party SDK, and does not sell or transfer user data to third parties.</li>
+    <li>It runs no backend server and uploads no audio, lyrics or usage records. Its only outbound requests go to Suno official hosts, their CDN and their S3 storage hosts.</li>
+    <li>It does not use data for any purpose unrelated to its single purpose of exporting songs you can access on Suno into local files, and never for creditworthiness or lending purposes.</li>
+  </ul>
+
+  <h3>4. Storage and retention</h3>
+  <p>All settings stay in your browser. Exported files stay in the folder you choose. There is no cloud copy, so there is no server-side retention period.</p>
+
+  <h3>5. Why each permission is needed</h3>
+  <ul>
+    <li><code>storage</code>: to keep the export settings and folder grant described above.</li>
+    <li><code>downloads</code>: to hand generated audio, lyrics and metadata to the browser download manager so files land in your chosen folder.</li>
+    <li><code>webRequest</code>: to observe, read-only, requests your Suno page already makes and reuse that session's authorization header when requesting audio you can access.</li>
+    <li><code>scripting</code>: to inject the download panel on suno.com and open it when you click the extension icon.</li>
+    <li>Host permissions (suno.com, Suno API and CDN, S3 storage hosts): to read track details, request Suno's official download URL, and download audio, cover art and lyrics.</li>
+  </ul>
+
+  <h3>6. Children</h3>
+  <p>The extension is not directed to children under 13 and does not knowingly process their personal data.</p>
+
+  <h3>7. Relationship with Suno</h3>
+  <p>This is an independently developed third-party tool. It is not affiliated with, endorsed by or sponsored by Suno. Suno and its marks belong to their respective owners.</p>
+
+  <h3>8. Changes</h3>
+  <p>If our practices change, we will update this page and the effective date. Continued use of the extension means you accept the updated policy.</p>
+
+  <h3>9. Contact</h3>
+  <p>For questions about this policy, or if you want to upgrade to a higher permission tier or buy our other products and services, contact us directly:</p>
+  <div class="contact">
+    <ul>
+      <li>Email: 361053120@163.com</li>
+      <li>WeChat: oko123888</li>
+      <li>Phone: +86 633 815 3366, Mobile: +86 152 0633 9995</li>
+      <li>The Contact us button in the extension panel points to the same channel</li>
+    </ul>
+  </div>
+  <p>We will get back to you as soon as we can.</p>
+
+  <footer>Suno Downloader - TrackCrate · Chrome Web Store ID ieadgkimpoakjepofepjhfoodoemeboo</footer>
+</div>
+</body>
+</html>
